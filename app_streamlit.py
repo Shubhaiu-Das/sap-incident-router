@@ -181,20 +181,6 @@ with left:
 
     analyse_clicked = st.button("Analyse →", type="primary", use_container_width=True)
 
-    st.markdown('<div class="section-hdr">EXAMPLE TICKETS</div>', unsafe_allow_html=True)
-    examples = [
-        ("🔐 Auth",    "User cannot access MIGO. SU53 shows missing auth for M_MSEG_BWA movement type 101."),
-        ("📦 WM",      "3PL replenishment not creating transfer order in VL31N. WM movement type 101 inbound delivery."),
-        ("💰 FI",      "Invoice 1900123456 stuck in VIM workflow. Approver not notified. Document parked via FB60."),
-        ("🔗 EDI",     "EDI 856 IDOC inbound failed. Partner profile not found. Message type DESADV port EDIPORT01."),
-        ("🚚 SD",      "Delivery VL02N cannot be posted. Picking not confirmed. Customer order 0000123456."),
-        ("⚙️ TECH",    "SM37 job ZSALES_EXTRACT failed. ST22 short dump DBIF_RSQL_INVALID_CURSOR line 245."),
-    ]
-    for label, ex in examples:
-        if st.button(f"{label}", key=ex, use_container_width=True):
-            st.session_state["ticket_input"] = ex
-            st.rerun()
-
 with right:
     st.markdown('<div class="section-hdr">ANALYSIS RESULT</div>', unsafe_allow_html=True)
 
