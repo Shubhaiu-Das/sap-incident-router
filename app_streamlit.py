@@ -11,7 +11,7 @@ from pathlib import Path
 
 import streamlit as st
 
-sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).parent / "sap_router"))
 import router  # noqa: E402
 
 # ── Page config ───────────────────────────────────────────────────────────────
